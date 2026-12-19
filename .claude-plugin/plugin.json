@@ -1,0 +1,37 @@
+{
+  "name": "paidsync-tiktok-ads-skills",
+  "displayName": "TikTok Ads Skills by PaidSync.ai",
+  "version": "1.0.0",
+  "description": "TikTok Ads skills: account audit, wasted spend, pixel and Events API check, creative fatigue, campaign build and results recap. Work from your TikTok Ads Manager exports, or live through the bundled PaidSync connector and the skills ask for your approval before any change.",
+  "author": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai",
+    "url": "https://paidsync.ai"
+  },
+  "homepage": "https://paidsync.ai/connect?utm_source=claude_directory&utm_medium=plugin&utm_campaign=paidsync-tiktok-ads-skills",
+  "repository": "https://github.com/PaidSync/paidsync-tiktok-ads-skills",
+  "license": "MIT",
+  "keywords": [
+    "tiktok-ads",
+    "tiktok-ads-manager",
+    "tiktok-pixel",
+    "events-api",
+    "creative-fatigue",
+    "ppc-audit",
+    "agent-skills"
+  ],
+  "privacyPolicyUrl": "https://paidsync.ai/privacy",
+  "termsOfServiceUrl": "https://paidsync.ai/terms",
+  "skills": "./skills",
+  "mcpServers": {
+    "paidsync": {
+      "type": "http",
+      "url": "https://mcp.paidsync.ai/mcp",
+      "headers": {
+        "X-PaidSync-Plugin": "tiktok-ads-skills"
+      }
+    }
+  },
+  "supportUrl": "https://github.com/PaidSync/paidsync-tiktok-ads-skills/issues",
+  "documentationUrl": "https://github.com/PaidSync/paidsync-tiktok-ads-skills#readme"
+}

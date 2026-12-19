@@ -1,0 +1,17 @@
+{
+  "name": "paidsync-tiktok-ads-skills",
+  "owner": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai",
+    "url": "https://paidsync.ai"
+  },
+  "description": "TikTok Ads Skills by PaidSync.ai: TikTok ads skills for Claude Code and Codex.",
+  "plugins": [
+    {
+      "name": "paidsync-tiktok-ads-skills",
+      "source": "./",
+      "description": "TikTok Ads skills: account audit, wasted spend, pixel and Events API check, creative fatigue, campaign build, results recap.",
+      "category": "marketing"
+    }
+  ]
+}
